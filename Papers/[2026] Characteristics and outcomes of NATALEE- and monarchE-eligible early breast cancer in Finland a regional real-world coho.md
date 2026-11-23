@@ -5,15 +5,15 @@ if: Unknown
 published: "2026-11-05"
 doi: "10.1093/oncolo/oyag419"
 pmid: 42899399
-zotero_link: "zotero://select/items/0_88ZMQXM5"
+zotero_link: "zotero://select/items/0_VINUIA2F"
 tags: #BC #HR+HER2- #GeminiAnalyzed
-sync_date: 2026-11-16
+sync_date: 2026-11-23
 ---
 # Characteristics and outcomes of NATALEE- and monarchE-eligible early breast cancer in Finland: a regional real-world cohort study.
 - **Journal**: The oncologist (**IF: Unknown**)
 - **Published**: 2026-11-05 | **PMID**: 42899399
 - **DOI**: [10.1093/oncolo/oyag419](https://doi.org/10.1093/oncolo/oyag419)
-- **Zotero**: [点击跳转 Zotero 库](zotero://select/items/0_88ZMQXM5)
+- **Zotero**: [点击跳转 Zotero 库](zotero://select/items/0_VINUIA2F)
 
 
 > [!warning] Gemini 解析失败

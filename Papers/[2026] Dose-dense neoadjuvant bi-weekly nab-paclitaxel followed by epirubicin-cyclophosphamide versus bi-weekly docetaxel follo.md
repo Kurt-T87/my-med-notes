@@ -5,15 +5,15 @@ if: 12.5
 published: "2026-11-09"
 doi: "10.1007/s10549-026-08091-4"
 pmid: 43003936
-zotero_link: "zotero://select/items/0_WBUQB298"
+zotero_link: "zotero://select/items/0_WW9J94RC"
 tags: #BC #HR+HER2- #GeminiAnalyzed
-sync_date: 2026-11-16
+sync_date: 2026-11-23
 ---
 # Dose-dense neoadjuvant bi-weekly nab-paclitaxel followed by epirubicin-cyclophosphamide versus bi-weekly docetaxel followed by epirubicin-cyclophosphamide in patients with HR+/HER2- early breast cancer: a multicentre, randomised, phase III trial.
 - **Journal**: Breast cancer research and treatment (**IF: 12.5**)
 - **Published**: 2026-11-09 | **PMID**: 43003936
 - **DOI**: [10.1007/s10549-026-08091-4](https://doi.org/10.1007/s10549-026-08091-4)
-- **Zotero**: [点击跳转 Zotero 库](zotero://select/items/0_WBUQB298)
+- **Zotero**: [点击跳转 Zotero 库](zotero://select/items/0_WW9J94RC)
 
 
 > [!warning] Gemini 解析失败

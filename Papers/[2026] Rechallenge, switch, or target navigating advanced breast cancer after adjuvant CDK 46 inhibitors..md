@@ -5,15 +5,15 @@ if: 12.5
 published: "2026-11-14"
 doi: "10.1007/s10549-026-08132-y"
 pmid: 43033310
-zotero_link: "zotero://select/items/0_2TV9AH25"
+zotero_link: "zotero://select/items/0_HRI98QXD"
 tags: #BC #HR+HER2- #GeminiAnalyzed
-sync_date: 2026-11-16
+sync_date: 2026-11-23
 ---
 # Rechallenge, switch, or target? navigating advanced breast cancer after adjuvant CDK 4/6 inhibitors.
 - **Journal**: Breast cancer research and treatment (**IF: 12.5**)
 - **Published**: 2026-11-14 | **PMID**: 43033310
 - **DOI**: [10.1007/s10549-026-08132-y](https://doi.org/10.1007/s10549-026-08132-y)
-- **Zotero**: [点击跳转 Zotero 库](zotero://select/items/0_2TV9AH25)
+- **Zotero**: [点击跳转 Zotero 库](zotero://select/items/0_HRI98QXD)
 
 
 > [!warning] Gemini 解析失败

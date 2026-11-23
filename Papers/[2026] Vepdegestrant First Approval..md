@@ -5,15 +5,15 @@ if: Unknown
 published: "2026-11-01"
 doi: "10.1007/s40265-026-02372-4"
 pmid: 42663865
-zotero_link: "zotero://select/items/0_T5CZMW45"
+zotero_link: "zotero://select/items/0_P6QW99F4"
 tags: #BC #HR+HER2- #GeminiAnalyzed
-sync_date: 2026-11-16
+sync_date: 2026-11-23
 ---
 # Vepdegestrant: First Approval.
 - **Journal**: Drugs (**IF: Unknown**)
 - **Published**: 2026-11-01 | **PMID**: 42663865
 - **DOI**: [10.1007/s40265-026-02372-4](https://doi.org/10.1007/s40265-026-02372-4)
-- **Zotero**: [点击跳转 Zotero 库](zotero://select/items/0_T5CZMW45)
+- **Zotero**: [点击跳转 Zotero 库](zotero://select/items/0_P6QW99F4)
 
 
 > [!warning] Gemini 解析失败

@@ -5,15 +5,15 @@ if: 7.9
 published: "2026-11-01"
 doi: "10.1016/j.clbc.2026.09.009"
 pmid: 42879936
-zotero_link: "zotero://select/items/0_UZ4UHVB7"
+zotero_link: "zotero://select/items/0_NKV66J4T"
 tags: #BC #HR+HER2- #GeminiAnalyzed
-sync_date: 2026-11-16
+sync_date: 2026-11-23
 ---
 # Prognostic Value of Baseline Metabolic Tumor Volume on [<sup>18</sup>F]FDG PET/CT in Metastatic Breast Cancer Treated With CDK4/6 Inhibitors.
 - **Journal**: Clinical breast cancer (**IF: 7.9**)
 - **Published**: 2026-11-01 | **PMID**: 42879936
 - **DOI**: [10.1016/j.clbc.2026.09.009](https://doi.org/10.1016/j.clbc.2026.09.009)
-- **Zotero**: [点击跳转 Zotero 库](zotero://select/items/0_UZ4UHVB7)
+- **Zotero**: [点击跳转 Zotero 库](zotero://select/items/0_NKV66J4T)
 
 
 > [!warning] Gemini 解析失败

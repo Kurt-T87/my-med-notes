@@ -5,15 +5,15 @@ if: Unknown
 published: "2026-11-08"
 doi: "10.3390/ijms272110002"
 pmid: 43028247
-zotero_link: "zotero://select/items/0_JQWRS53Z"
+zotero_link: "zotero://select/items/0_F948HTDH"
 tags: #BC #HR+HER2- #GeminiAnalyzed
-sync_date: 2026-11-16
+sync_date: 2026-11-23
 ---
 # Hormonal Influence on Breast Cancer Progression.
 - **Journal**: International journal of molecular sciences (**IF: Unknown**)
 - **Published**: 2026-11-08 | **PMID**: 43028247
 - **DOI**: [10.3390/ijms272110002](https://doi.org/10.3390/ijms272110002)
-- **Zotero**: [点击跳转 Zotero 库](zotero://select/items/0_JQWRS53Z)
+- **Zotero**: [点击跳转 Zotero 库](zotero://select/items/0_F948HTDH)
 
 
 > [!warning] Gemini 解析失败

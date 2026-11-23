@@ -5,15 +5,15 @@ if: 7.9
 published: "2026-11-01"
 doi: "10.1016/j.clbc.2026.10.003"
 pmid: 42994133
-zotero_link: "zotero://select/items/0_ZFQCA5FU"
+zotero_link: "zotero://select/items/0_9IAAWIBE"
 tags: #BC #HR+HER2- #GeminiAnalyzed
-sync_date: 2026-11-16
+sync_date: 2026-11-23
 ---
 # 2026 Key European Guideline Changes for Metastatic Breast Cancer and Their Impact on Practice-Commentary Based on a Virtual Focus Group.
 - **Journal**: Clinical breast cancer (**IF: 7.9**)
 - **Published**: 2026-11-01 | **PMID**: 42994133
 - **DOI**: [10.1016/j.clbc.2026.10.003](https://doi.org/10.1016/j.clbc.2026.10.003)
-- **Zotero**: [点击跳转 Zotero 库](zotero://select/items/0_ZFQCA5FU)
+- **Zotero**: [点击跳转 Zotero 库](zotero://select/items/0_9IAAWIBE)
 
 
 > [!warning] Gemini 解析失败

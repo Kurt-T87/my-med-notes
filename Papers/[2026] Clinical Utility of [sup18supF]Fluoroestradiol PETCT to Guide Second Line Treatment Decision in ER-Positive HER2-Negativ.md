@@ -5,15 +5,15 @@ if: 7.9
 published: "2026-11-01"
 doi: "10.1016/j.clbc.2026.09.008"
 pmid: 42892305
-zotero_link: "zotero://select/items/0_5U75JNMW"
+zotero_link: "zotero://select/items/0_63VK886C"
 tags: #BC #HR+HER2- #GeminiAnalyzed
-sync_date: 2026-11-16
+sync_date: 2026-11-23
 ---
 # Clinical Utility of [<sup>18</sup>F]Fluoroestradiol PET/CT to Guide Second Line Treatment Decision in ER-Positive HER2-Negative Metastatic Breast Cancer After Progression on First Line Endocrine Therapy.
 - **Journal**: Clinical breast cancer (**IF: 7.9**)
 - **Published**: 2026-11-01 | **PMID**: 42892305
 - **DOI**: [10.1016/j.clbc.2026.09.008](https://doi.org/10.1016/j.clbc.2026.09.008)
-- **Zotero**: [点击跳转 Zotero 库](zotero://select/items/0_5U75JNMW)
+- **Zotero**: [点击跳转 Zotero 库](zotero://select/items/0_63VK886C)
 
 
 > [!warning] Gemini 解析失败

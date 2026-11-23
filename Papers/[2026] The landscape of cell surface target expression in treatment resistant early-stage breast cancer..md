@@ -5,15 +5,15 @@ if: 12.5
 published: "2026-11-09"
 doi: "10.1007/s10549-026-08120-2"
 pmid: 43004029
-zotero_link: "zotero://select/items/0_SN3S2TU9"
+zotero_link: "zotero://select/items/0_36UAK695"
 tags: #BC #HR+HER2- #GeminiAnalyzed
-sync_date: 2026-11-16
+sync_date: 2026-11-23
 ---
 # The landscape of cell surface target expression in treatment resistant early-stage breast cancer.
 - **Journal**: Breast cancer research and treatment (**IF: 12.5**)
 - **Published**: 2026-11-09 | **PMID**: 43004029
 - **DOI**: [10.1007/s10549-026-08120-2](https://doi.org/10.1007/s10549-026-08120-2)
-- **Zotero**: [点击跳转 Zotero 库](zotero://select/items/0_SN3S2TU9)
+- **Zotero**: [点击跳转 Zotero 库](zotero://select/items/0_36UAK695)
 
 
 > [!warning] Gemini 解析失败

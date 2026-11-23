@@ -5,15 +5,15 @@ if: Unknown
 published: "2026-11-12"
 doi: "10.1186/s12957-026-04479-0"
 pmid: 43021349
-zotero_link: "zotero://select/items/0_62KG9WD5"
+zotero_link: "zotero://select/items/0_IMC25A4U"
 tags: #BC #HR+HER2- #GeminiAnalyzed
-sync_date: 2026-11-16
+sync_date: 2026-11-23
 ---
 # A clinicopathological-MRI model for predicting pathological complete response after neoadjuvant therapy in breast cancer: a single-center retrospective study with transcriptomic pathway exploration.
 - **Journal**: World journal of surgical oncology (**IF: Unknown**)
 - **Published**: 2026-11-12 | **PMID**: 43021349
 - **DOI**: [10.1186/s12957-026-04479-0](https://doi.org/10.1186/s12957-026-04479-0)
-- **Zotero**: [点击跳转 Zotero 库](zotero://select/items/0_62KG9WD5)
+- **Zotero**: [点击跳转 Zotero 库](zotero://select/items/0_IMC25A4U)
 
 
 > [!warning] Gemini 解析失败
