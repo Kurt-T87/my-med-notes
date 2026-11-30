@@ -5,15 +5,15 @@ if: 12.8
 published: "2026-11-17"
 doi: "10.1016/j.xcrm.2026.103129"
 pmid: 42976854
-zotero_link: "zotero://select/items/0_7PTA6A28"
+zotero_link: "zotero://select/items/0_XHFSHKGG"
 tags: #BC #HR+HER2- #GeminiAnalyzed
-sync_date: 2026-11-23
+sync_date: 2026-11-30
 ---
 # An integrated breast cancer transcriptomic atlas defines clinical subtypes and informs cellular origin.
 - **Journal**: Cell reports. Medicine (**IF: 12.8**)
 - **Published**: 2026-11-17 | **PMID**: 42976854
 - **DOI**: [10.1016/j.xcrm.2026.103129](https://doi.org/10.1016/j.xcrm.2026.103129)
-- **Zotero**: [点击跳转 Zotero 库](zotero://select/items/0_7PTA6A28)
+- **Zotero**: [点击跳转 Zotero 库](zotero://select/items/0_XHFSHKGG)
 
 
 > [!warning] Gemini 解析失败

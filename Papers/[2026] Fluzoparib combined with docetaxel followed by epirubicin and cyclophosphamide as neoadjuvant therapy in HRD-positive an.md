@@ -5,15 +5,15 @@ if: 12.5
 published: "2026-11-16"
 doi: "10.1007/s10549-026-08126-w"
 pmid: 43037769
-zotero_link: "zotero://select/items/0_GDX74ZF3"
+zotero_link: "zotero://select/items/0_BXPI55XS"
 tags: #BC #HR+HER2- #GeminiAnalyzed
-sync_date: 2026-11-23
+sync_date: 2026-11-30
 ---
 # Fluzoparib combined with docetaxel followed by epirubicin and cyclophosphamide as neoadjuvant therapy in HRD-positive and/or gBRCA-mutated HR+/HER2- early breast cancer: a single-arm phase II study.
 - **Journal**: Breast cancer research and treatment (**IF: 12.5**)
 - **Published**: 2026-11-16 | **PMID**: 43037769
 - **DOI**: [10.1007/s10549-026-08126-w](https://doi.org/10.1007/s10549-026-08126-w)
-- **Zotero**: [点击跳转 Zotero 库](zotero://select/items/0_GDX74ZF3)
+- **Zotero**: [点击跳转 Zotero 库](zotero://select/items/0_BXPI55XS)
 
 
 > [!warning] Gemini 解析失败

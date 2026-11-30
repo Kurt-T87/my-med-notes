@@ -5,15 +5,15 @@ if: 12.8
 published: "2026-11-01"
 doi: "10.1701/4802.48289"
 pmid: 42979886
-zotero_link: "zotero://select/items/0_9C6VZARM"
+zotero_link: "zotero://select/items/0_GKAK4AB9"
 tags: #BC #HR+HER2- #GeminiAnalyzed
-sync_date: 2026-11-23
+sync_date: 2026-11-30
 ---
 # [Efficacy of sacituzumab govitecan following treatment with trastuzumab deruxtecan in a patient with HR-positive/HER2-low metastatic breast cancer.].
 - **Journal**: Recenti progressi in medicina (**IF: 12.8**)
 - **Published**: 2026-11-01 | **PMID**: 42979886
 - **DOI**: [10.1701/4802.48289](https://doi.org/10.1701/4802.48289)
-- **Zotero**: [点击跳转 Zotero 库](zotero://select/items/0_9C6VZARM)
+- **Zotero**: [点击跳转 Zotero 库](zotero://select/items/0_GKAK4AB9)
 
 
 > [!warning] Gemini 解析失败

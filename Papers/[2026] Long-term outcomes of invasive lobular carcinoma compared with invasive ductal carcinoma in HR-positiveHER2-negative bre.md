@@ -5,15 +5,15 @@ if: 7.9
 published: "2026-11-01"
 doi: "10.1007/s12282-026-01922-8"
 pmid: 42828641
-zotero_link: "zotero://select/items/0_WUAC94SC"
+zotero_link: "zotero://select/items/0_GV79R4AX"
 tags: #BC #HR+HER2- #GeminiAnalyzed
-sync_date: 2026-11-23
+sync_date: 2026-11-30
 ---
 # Long-term outcomes of invasive lobular carcinoma compared with invasive ductal carcinoma in HR-positive/HER2-negative breast cancer: a focus on luminal subtypes.
 - **Journal**: Breast cancer (Tokyo, Japan) (**IF: 7.9**)
 - **Published**: 2026-11-01 | **PMID**: 42828641
 - **DOI**: [10.1007/s12282-026-01922-8](https://doi.org/10.1007/s12282-026-01922-8)
-- **Zotero**: [点击跳转 Zotero 库](zotero://select/items/0_WUAC94SC)
+- **Zotero**: [点击跳转 Zotero 库](zotero://select/items/0_GV79R4AX)
 
 
 > [!warning] Gemini 解析失败

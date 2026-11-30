@@ -5,15 +5,15 @@ if: Unknown
 published: "2026-11-01"
 doi: "10.1097/CCO.0000000000001267"
 pmid: 42687443
-zotero_link: "zotero://select/items/0_I8W3Q4SX"
+zotero_link: "zotero://select/items/0_EMKPSD5W"
 tags: #BC #HR+HER2- #GeminiAnalyzed
-sync_date: 2026-11-23
+sync_date: 2026-11-30
 ---
 # Implementing liquid biopsy in HR+/HER2- metastatic breast cancer: challenges and opportunities.
 - **Journal**: Current opinion in oncology (**IF: Unknown**)
 - **Published**: 2026-11-01 | **PMID**: 42687443
 - **DOI**: [10.1097/CCO.0000000000001267](https://doi.org/10.1097/CCO.0000000000001267)
-- **Zotero**: [点击跳转 Zotero 库](zotero://select/items/0_I8W3Q4SX)
+- **Zotero**: [点击跳转 Zotero 库](zotero://select/items/0_EMKPSD5W)
 
 
 > [!warning] Gemini 解析失败

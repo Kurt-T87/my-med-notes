@@ -5,15 +5,15 @@ if: 12.5
 published: "2026-11-09"
 doi: "10.1007/s10549-026-08116-y"
 pmid: 43003957
-zotero_link: "zotero://select/items/0_FHRJNCSW"
+zotero_link: "zotero://select/items/0_W9ZSRQ4U"
 tags: #BC #HR+HER2- #GeminiAnalyzed
-sync_date: 2026-11-23
+sync_date: 2026-11-30
 ---
 # Pertuzumab in HER2-positive breast cancer: a systematic review and meta-analysis of randomized controlled trials.
 - **Journal**: Breast cancer research and treatment (**IF: 12.5**)
 - **Published**: 2026-11-09 | **PMID**: 43003957
 - **DOI**: [10.1007/s10549-026-08116-y](https://doi.org/10.1007/s10549-026-08116-y)
-- **Zotero**: [点击跳转 Zotero 库](zotero://select/items/0_FHRJNCSW)
+- **Zotero**: [点击跳转 Zotero 库](zotero://select/items/0_W9ZSRQ4U)
 
 
 > [!warning] Gemini 解析失败

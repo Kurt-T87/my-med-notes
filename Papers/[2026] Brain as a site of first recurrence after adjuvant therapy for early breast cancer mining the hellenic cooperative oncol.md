@@ -5,15 +5,15 @@ if: 12.5
 published: "2026-11-03"
 doi: "10.1007/s10549-026-08085-2"
 pmid: 42975747
-zotero_link: "zotero://select/items/0_AMQ27WEQ"
+zotero_link: "zotero://select/items/0_BWR99U2A"
 tags: #BC #HR+HER2- #GeminiAnalyzed
-sync_date: 2026-11-23
+sync_date: 2026-11-30
 ---
 # Brain as a site of first recurrence after adjuvant therapy for early breast cancer: mining the hellenic cooperative oncology group database-The BRACE study.
 - **Journal**: Breast cancer research and treatment (**IF: 12.5**)
 - **Published**: 2026-11-03 | **PMID**: 42975747
 - **DOI**: [10.1007/s10549-026-08085-2](https://doi.org/10.1007/s10549-026-08085-2)
-- **Zotero**: [点击跳转 Zotero 库](zotero://select/items/0_AMQ27WEQ)
+- **Zotero**: [点击跳转 Zotero 库](zotero://select/items/0_BWR99U2A)
 
 
 > [!warning] Gemini 解析失败

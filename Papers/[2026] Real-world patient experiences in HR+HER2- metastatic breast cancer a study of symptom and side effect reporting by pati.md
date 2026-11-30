@@ -5,15 +5,15 @@ if: 12.5
 published: "2026-11-09"
 doi: "10.1007/s10549-026-08129-7"
 pmid: 43004043
-zotero_link: "zotero://select/items/0_7AN5W63H"
+zotero_link: "zotero://select/items/0_G6PVZSUN"
 tags: #BC #HR+HER2- #GeminiAnalyzed
-sync_date: 2026-11-23
+sync_date: 2026-11-30
 ---
 # Real-world patient experiences in HR+/HER2- metastatic breast cancer: a study of symptom and side effect reporting by patients and physicians.
 - **Journal**: Breast cancer research and treatment (**IF: 12.5**)
 - **Published**: 2026-11-09 | **PMID**: 43004043
 - **DOI**: [10.1007/s10549-026-08129-7](https://doi.org/10.1007/s10549-026-08129-7)
-- **Zotero**: [点击跳转 Zotero 库](zotero://select/items/0_7AN5W63H)
+- **Zotero**: [点击跳转 Zotero 库](zotero://select/items/0_G6PVZSUN)
 
 
 > [!warning] Gemini 解析失败

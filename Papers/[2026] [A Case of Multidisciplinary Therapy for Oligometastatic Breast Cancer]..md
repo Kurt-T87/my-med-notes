@@ -5,15 +5,15 @@ if: Unknown
 published: "2026-11-01"
 doi: ""
 pmid: 43039379
-zotero_link: "zotero://select/items/0_ZMFF7RKV"
+zotero_link: "zotero://select/items/0_Z75J77VC"
 tags: #BC #HR+HER2- #GeminiAnalyzed
-sync_date: 2026-11-23
+sync_date: 2026-11-30
 ---
 # [A Case of Multidisciplinary Therapy for Oligometastatic Breast Cancer].
 - **Journal**: Gan to kagaku ryoho. Cancer & chemotherapy (**IF: Unknown**)
 - **Published**: 2026-11-01 | **PMID**: 43039379
 - **DOI**: [](https://doi.org/)
-- **Zotero**: [点击跳转 Zotero 库](zotero://select/items/0_ZMFF7RKV)
+- **Zotero**: [点击跳转 Zotero 库](zotero://select/items/0_Z75J77VC)
 
 
 > [!warning] Gemini 解析失败

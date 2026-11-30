@@ -5,15 +5,15 @@ if: Unknown
 published: "2026-01-01"
 doi: "10.1371/journal.pone.0361987"
 pmid: 42993740
-zotero_link: "zotero://select/items/0_AKIBRCW6"
+zotero_link: "zotero://select/items/0_M6AC32WI"
 tags: #BC #HR+HER2- #GeminiAnalyzed
-sync_date: 2026-11-23
+sync_date: 2026-11-30
 ---
 # Uncovering the immune microenvironmental atlas of breast cancer molecular subtypes based on single-cell transcriptomics.
 - **Journal**: PloS one (**IF: Unknown**)
 - **Published**: 2026-01-01 | **PMID**: 42993740
 - **DOI**: [10.1371/journal.pone.0361987](https://doi.org/10.1371/journal.pone.0361987)
-- **Zotero**: [点击跳转 Zotero 库](zotero://select/items/0_AKIBRCW6)
+- **Zotero**: [点击跳转 Zotero 库](zotero://select/items/0_M6AC32WI)
 
 
 > [!warning] Gemini 解析失败

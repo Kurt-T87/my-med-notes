@@ -5,15 +5,15 @@ if: Unknown
 published: "2026-11-12"
 doi: "10.1186/s12885-026-17282-7"
 pmid: 43015657
-zotero_link: "zotero://select/items/0_M5WJX6SZ"
+zotero_link: "zotero://select/items/0_JNHX442I"
 tags: #BC #HR+HER2- #GeminiAnalyzed
-sync_date: 2026-11-23
+sync_date: 2026-11-30
 ---
 # Linking dietary-derived arsenic exposure to blood serum arsenic burden, potential food sources, and breast cancer risk in the EPIC-Heidelberg cohort.
 - **Journal**: BMC cancer (**IF: Unknown**)
 - **Published**: 2026-11-12 | **PMID**: 43015657
 - **DOI**: [10.1186/s12885-026-17282-7](https://doi.org/10.1186/s12885-026-17282-7)
-- **Zotero**: [点击跳转 Zotero 库](zotero://select/items/0_M5WJX6SZ)
+- **Zotero**: [点击跳转 Zotero 库](zotero://select/items/0_JNHX442I)
 
 
 > [!warning] Gemini 解析失败
