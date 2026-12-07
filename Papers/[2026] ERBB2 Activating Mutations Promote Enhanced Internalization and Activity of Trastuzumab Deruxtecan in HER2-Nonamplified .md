@@ -5,15 +5,15 @@ if: 12.5
 published: "2026-11-16"
 doi: "10.1158/1078-0432.CCR-26-0198"
 pmid: 42714867
-zotero_link: "zotero://select/items/0_MVQ77UC9"
+zotero_link: "zotero://select/items/0_2RW3RMN4"
 tags: #BC #HR+HER2- #GeminiAnalyzed
-sync_date: 2026-11-30
+sync_date: 2026-12-07
 ---
 # ERBB2 Activating Mutations Promote Enhanced Internalization and Activity of Trastuzumab Deruxtecan in HER2-Nonamplified Metastatic Breast Cancer.
 - **Journal**: Clinical cancer research : an official journal of the American Association for Cancer Research (**IF: 12.5**)
 - **Published**: 2026-11-16 | **PMID**: 42714867
 - **DOI**: [10.1158/1078-0432.CCR-26-0198](https://doi.org/10.1158/1078-0432.CCR-26-0198)
-- **Zotero**: [点击跳转 Zotero 库](zotero://select/items/0_MVQ77UC9)
+- **Zotero**: [点击跳转 Zotero 库](zotero://select/items/0_2RW3RMN4)
 
 
 > [!warning] Gemini 解析失败

@@ -5,15 +5,15 @@ if: 12.8
 published: "2026-11-19"
 doi: "10.3390/medicina62112275"
 pmid: 43091672
-zotero_link: "zotero://select/items/0_5TD8RW4H"
+zotero_link: "zotero://select/items/0_QFCDDU3K"
 tags: #BC #HR+HER2- #GeminiAnalyzed
-sync_date: 2026-11-30
+sync_date: 2026-12-07
 ---
 # Beyond Hormone Receptor Positivity: Prognostic Value of ER, PR, and Ki-67 Expression Levels in CDK4/6 Inhibitor-Treated Metastatic Breast Cancer: A Multicenter Real-World Study.
 - **Journal**: Medicina (Kaunas, Lithuania) (**IF: 12.8**)
 - **Published**: 2026-11-19 | **PMID**: 43091672
 - **DOI**: [10.3390/medicina62112275](https://doi.org/10.3390/medicina62112275)
-- **Zotero**: [点击跳转 Zotero 库](zotero://select/items/0_5TD8RW4H)
+- **Zotero**: [点击跳转 Zotero 库](zotero://select/items/0_QFCDDU3K)
 
 
 > [!warning] Gemini 解析失败

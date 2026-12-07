@@ -5,15 +5,15 @@ if: 12.5
 published: "2026-11-19"
 doi: "10.1007/s10549-026-08123-z"
 pmid: 43055841
-zotero_link: "zotero://select/items/0_QPI66EFX"
+zotero_link: "zotero://select/items/0_FAB4NTXQ"
 tags: #BC #HR+HER2- #GeminiAnalyzed
-sync_date: 2026-11-30
+sync_date: 2026-12-07
 ---
 # Adjuvant chemotherapy and overall survival in premenopausal women with HR+/HER2 - early breast cancer: a national cancer database analysis in the era of genomic testing and CDK4/6 inhibitors.
 - **Journal**: Breast cancer research and treatment (**IF: 12.5**)
 - **Published**: 2026-11-19 | **PMID**: 43055841
 - **DOI**: [10.1007/s10549-026-08123-z](https://doi.org/10.1007/s10549-026-08123-z)
-- **Zotero**: [点击跳转 Zotero 库](zotero://select/items/0_QPI66EFX)
+- **Zotero**: [点击跳转 Zotero 库](zotero://select/items/0_FAB4NTXQ)
 
 
 > [!warning] Gemini 解析失败

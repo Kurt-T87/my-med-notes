@@ -5,15 +5,15 @@ if: Unknown
 published: "2026-11-26"
 doi: "10.1007/s10552-026-02284-4"
 pmid: 43097086
-zotero_link: "zotero://select/items/0_HGE2R88T"
+zotero_link: "zotero://select/items/0_3FRPSA8W"
 tags: #BC #HR+HER2- #GeminiAnalyzed
-sync_date: 2026-11-30
+sync_date: 2026-12-07
 ---
 # Conditional survival reveals a prognostic crossover by molecular subtype, but not by anatomic stage, in female breast cancer: a population-based SEER study, 2010-2022.
 - **Journal**: Cancer causes & control : CCC (**IF: Unknown**)
 - **Published**: 2026-11-26 | **PMID**: 43097086
 - **DOI**: [10.1007/s10552-026-02284-4](https://doi.org/10.1007/s10552-026-02284-4)
-- **Zotero**: [点击跳转 Zotero 库](zotero://select/items/0_HGE2R88T)
+- **Zotero**: [点击跳转 Zotero 库](zotero://select/items/0_3FRPSA8W)
 
 
 > [!warning] Gemini 解析失败

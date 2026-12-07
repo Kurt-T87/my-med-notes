@@ -5,15 +5,15 @@ if: Unknown
 published: "2026-11-09"
 doi: "10.1007/s00228-026-04218-0"
 pmid: 43002259
-zotero_link: "zotero://select/items/0_43XRBA7S"
+zotero_link: "zotero://select/items/0_TNQZH74I"
 tags: #BC #HR+HER2- #GeminiAnalyzed
-sync_date: 2026-11-30
+sync_date: 2026-12-07
 ---
 # Sequencing trastuzumab deruxtecan and sacituzumab govitecan in metastatic breast cancer: a systematic review and meta-analysis.
 - **Journal**: European journal of clinical pharmacology (**IF: Unknown**)
 - **Published**: 2026-11-09 | **PMID**: 43002259
 - **DOI**: [10.1007/s00228-026-04218-0](https://doi.org/10.1007/s00228-026-04218-0)
-- **Zotero**: [点击跳转 Zotero 库](zotero://select/items/0_43XRBA7S)
+- **Zotero**: [点击跳转 Zotero 库](zotero://select/items/0_TNQZH74I)
 
 
 > [!warning] Gemini 解析失败
