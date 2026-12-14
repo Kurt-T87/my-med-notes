@@ -5,15 +5,15 @@ if: Unknown
 published: "2026-12-01"
 doi: "10.1016/j.ijbiomac.2026.154979"
 pmid: 42913755
-zotero_link: "zotero://select/items/0_PFNIZ6CI"
+zotero_link: "zotero://select/items/0_3K8REXV7"
 tags: #BC #HR+HER2- #GeminiAnalyzed
-sync_date: 2026-12-07
+sync_date: 2026-12-14
 ---
 # Fabrication of quantum dots-embedded citrus pectin nanoparticles for targeted theranostic applications in triple-negative breast cancer.
 - **Journal**: International journal of biological macromolecules (**IF: Unknown**)
 - **Published**: 2026-12-01 | **PMID**: 42913755
 - **DOI**: [10.1016/j.ijbiomac.2026.154979](https://doi.org/10.1016/j.ijbiomac.2026.154979)
-- **Zotero**: [点击跳转 Zotero 库](zotero://select/items/0_PFNIZ6CI)
+- **Zotero**: [点击跳转 Zotero 库](zotero://select/items/0_3K8REXV7)
 
 
 > [!warning] Gemini 解析失败

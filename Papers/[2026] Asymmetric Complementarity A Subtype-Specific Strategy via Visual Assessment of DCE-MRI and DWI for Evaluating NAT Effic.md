@@ -5,15 +5,15 @@ if: Unknown
 published: "2026-12-01"
 doi: "10.1016/j.acra.2026.09.026"
 pmid: 42838879
-zotero_link: "zotero://select/items/0_QJJ2PTTW"
+zotero_link: "zotero://select/items/0_QPRGHNAX"
 tags: #BC #HR+HER2- #GeminiAnalyzed
-sync_date: 2026-12-07
+sync_date: 2026-12-14
 ---
 # Asymmetric Complementarity: A Subtype-Specific Strategy via Visual Assessment of DCE-MRI and DWI for Evaluating NAT Efficacy in Breast Cancer.
 - **Journal**: Academic radiology (**IF: Unknown**)
 - **Published**: 2026-12-01 | **PMID**: 42838879
 - **DOI**: [10.1016/j.acra.2026.09.026](https://doi.org/10.1016/j.acra.2026.09.026)
-- **Zotero**: [点击跳转 Zotero 库](zotero://select/items/0_QJJ2PTTW)
+- **Zotero**: [点击跳转 Zotero 库](zotero://select/items/0_QPRGHNAX)
 
 
 > [!warning] Gemini 解析失败

@@ -5,15 +5,15 @@ if: 12.5
 published: "2026-11-16"
 doi: "10.1007/s10549-026-08127-9"
 pmid: 43037699
-zotero_link: "zotero://select/items/0_ZZVTM2UD"
+zotero_link: "zotero://select/items/0_DNC2AFZV"
 tags: #BC #HR+HER2- #GeminiAnalyzed
-sync_date: 2026-12-07
+sync_date: 2026-12-14
 ---
 # Updated insights into breast cancer survival disparities by race/ethnicity and HR/HER2 molecular subtypes: a Florida population-based analysis.
 - **Journal**: Breast cancer research and treatment (**IF: 12.5**)
 - **Published**: 2026-11-16 | **PMID**: 43037699
 - **DOI**: [10.1007/s10549-026-08127-9](https://doi.org/10.1007/s10549-026-08127-9)
-- **Zotero**: [点击跳转 Zotero 库](zotero://select/items/0_ZZVTM2UD)
+- **Zotero**: [点击跳转 Zotero 库](zotero://select/items/0_DNC2AFZV)
 
 
 > [!warning] Gemini 解析失败

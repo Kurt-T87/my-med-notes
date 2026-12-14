@@ -5,15 +5,15 @@ if: 12.5
 published: "2026-12-01"
 doi: "10.1158/1078-0432.CCR-25-3775"
 pmid: 42832372
-zotero_link: "zotero://select/items/0_A236PQQN"
+zotero_link: "zotero://select/items/0_AH6FR34F"
 tags: #BC #HR+HER2- #GeminiAnalyzed
-sync_date: 2026-12-07
+sync_date: 2026-12-14
 ---
 # Endotrophin Is a Circulating Fibroinflammatory Biomarker Associated with Treatment Response in Human Metastatic ER+ Breast Cancer.
 - **Journal**: Clinical cancer research : an official journal of the American Association for Cancer Research (**IF: 12.5**)
 - **Published**: 2026-12-01 | **PMID**: 42832372
 - **DOI**: [10.1158/1078-0432.CCR-25-3775](https://doi.org/10.1158/1078-0432.CCR-25-3775)
-- **Zotero**: [点击跳转 Zotero 库](zotero://select/items/0_A236PQQN)
+- **Zotero**: [点击跳转 Zotero 库](zotero://select/items/0_AH6FR34F)
 
 
 > [!warning] Gemini 解析失败

@@ -5,15 +5,15 @@ if: Unknown
 published: "2026-11-17"
 doi: "10.3390/ijms272210331"
 pmid: 43091953
-zotero_link: "zotero://select/items/0_AN278AA2"
+zotero_link: "zotero://select/items/0_C3NTVKNQ"
 tags: #BC #HR+HER2- #GeminiAnalyzed
-sync_date: 2026-12-07
+sync_date: 2026-12-14
 ---
 # Mechanisms of PARP Inhibitor Resistance and Potential Therapeutic Strategies in Breast Cancer.
 - **Journal**: International journal of molecular sciences (**IF: Unknown**)
 - **Published**: 2026-11-17 | **PMID**: 43091953
 - **DOI**: [10.3390/ijms272210331](https://doi.org/10.3390/ijms272210331)
-- **Zotero**: [点击跳转 Zotero 库](zotero://select/items/0_AN278AA2)
+- **Zotero**: [点击跳转 Zotero 库](zotero://select/items/0_C3NTVKNQ)
 
 
 > [!warning] Gemini 解析失败

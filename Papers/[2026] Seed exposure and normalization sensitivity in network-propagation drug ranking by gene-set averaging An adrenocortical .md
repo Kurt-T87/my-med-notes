@@ -5,15 +5,15 @@ if: Unknown
 published: "2026-01-01"
 doi: "10.1371/journal.pone.0358301"
 pmid: 43138175
-zotero_link: "zotero://select/items/0_GDGR2XFX"
+zotero_link: "zotero://select/items/0_XUQMJ9T9"
 tags: #BC #HR+HER2- #GeminiAnalyzed
-sync_date: 2026-12-07
+sync_date: 2026-12-14
 ---
 # Seed exposure and normalization sensitivity in network-propagation drug ranking by gene-set averaging: An adrenocortical carcinoma audit with breast-cancer and melanoma comparisons.
 - **Journal**: PloS one (**IF: Unknown**)
 - **Published**: 2026-01-01 | **PMID**: 43138175
 - **DOI**: [10.1371/journal.pone.0358301](https://doi.org/10.1371/journal.pone.0358301)
-- **Zotero**: [点击跳转 Zotero 库](zotero://select/items/0_GDGR2XFX)
+- **Zotero**: [点击跳转 Zotero 库](zotero://select/items/0_XUQMJ9T9)
 
 
 > [!warning] Gemini 解析失败

@@ -5,15 +5,15 @@ if: Unknown
 published: "2026-12-01"
 doi: "10.36721/PJPS.2026.39.12.331.1"
 pmid: 42708797
-zotero_link: "zotero://select/items/0_VMACZ4WC"
+zotero_link: "zotero://select/items/0_P8UNB8TS"
 tags: #BC #HR+HER2- #GeminiAnalyzed
-sync_date: 2026-12-07
+sync_date: 2026-12-14
 ---
 # <b>PGR expression as a pharmacogenomic companion biomarker to GENE70-derived genomic risk in ER-positive/HER2-negative breast cancer</b>.
 - **Journal**: Pakistan journal of pharmaceutical sciences (**IF: Unknown**)
 - **Published**: 2026-12-01 | **PMID**: 42708797
 - **DOI**: [10.36721/PJPS.2026.39.12.331.1](https://doi.org/10.36721/PJPS.2026.39.12.331.1)
-- **Zotero**: [点击跳转 Zotero 库](zotero://select/items/0_VMACZ4WC)
+- **Zotero**: [点击跳转 Zotero 库](zotero://select/items/0_P8UNB8TS)
 
 
 > [!warning] Gemini 解析失败

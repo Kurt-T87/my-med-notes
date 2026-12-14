@@ -5,15 +5,15 @@ if: 12.8
 published: "2026-12-01"
 doi: "10.1007/s12032-026-03566-2"
 pmid: 43117616
-zotero_link: "zotero://select/items/0_QFWBT9X8"
+zotero_link: "zotero://select/items/0_A6H72KNV"
 tags: #BC #HR+HER2- #GeminiAnalyzed
-sync_date: 2026-12-07
+sync_date: 2026-12-14
 ---
 # Palbociclib treatment in hormone receptor-positive/HER2-positive metastatic breast cancer: a narrative review of biological rationale, clinical evidence, and future perspectives.
 - **Journal**: Medical oncology (Northwood, London, England) (**IF: 12.8**)
 - **Published**: 2026-12-01 | **PMID**: 43117616
 - **DOI**: [10.1007/s12032-026-03566-2](https://doi.org/10.1007/s12032-026-03566-2)
-- **Zotero**: [点击跳转 Zotero 库](zotero://select/items/0_QFWBT9X8)
+- **Zotero**: [点击跳转 Zotero 库](zotero://select/items/0_A6H72KNV)
 
 
 > [!warning] Gemini 解析失败

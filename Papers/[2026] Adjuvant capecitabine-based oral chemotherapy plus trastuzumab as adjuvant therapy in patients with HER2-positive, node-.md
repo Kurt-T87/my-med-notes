@@ -5,15 +5,15 @@ if: 25.2
 published: "2026-11-15"
 doi: "10.1186/s13045-026-01853-z"
 pmid: 43035449
-zotero_link: "zotero://select/items/0_C6V7G8AB"
+zotero_link: "zotero://select/items/0_4FE7I5W2"
 tags: #BC #HR+HER2- #GeminiAnalyzed
-sync_date: 2026-12-07
+sync_date: 2026-12-14
 ---
 # Adjuvant capecitabine-based oral chemotherapy plus trastuzumab as adjuvant therapy in patients with HER2-positive, node-negative breast tumors measuring 1 cm or smaller (ORCHID study).
 - **Journal**: Journal of hematology & oncology (**IF: 25.2**)
 - **Published**: 2026-11-15 | **PMID**: 43035449
 - **DOI**: [10.1186/s13045-026-01853-z](https://doi.org/10.1186/s13045-026-01853-z)
-- **Zotero**: [点击跳转 Zotero 库](zotero://select/items/0_C6V7G8AB)
+- **Zotero**: [点击跳转 Zotero 库](zotero://select/items/0_4FE7I5W2)
 
 
 > [!warning] Gemini 解析失败

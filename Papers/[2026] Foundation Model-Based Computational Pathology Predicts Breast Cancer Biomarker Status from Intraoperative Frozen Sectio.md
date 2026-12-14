@@ -5,15 +5,15 @@ if: Unknown
 published: "2026-12-01"
 doi: "10.1016/j.ajpath.2026.09.005"
 pmid: 42833414
-zotero_link: "zotero://select/items/0_29U7WMV5"
+zotero_link: "zotero://select/items/0_EUXECEDX"
 tags: #BC #HR+HER2- #GeminiAnalyzed
-sync_date: 2026-12-07
+sync_date: 2026-12-14
 ---
 # Foundation Model-Based Computational Pathology Predicts Breast Cancer Biomarker Status from Intraoperative Frozen Sections.
 - **Journal**: The American journal of pathology (**IF: Unknown**)
 - **Published**: 2026-12-01 | **PMID**: 42833414
 - **DOI**: [10.1016/j.ajpath.2026.09.005](https://doi.org/10.1016/j.ajpath.2026.09.005)
-- **Zotero**: [点击跳转 Zotero 库](zotero://select/items/0_29U7WMV5)
+- **Zotero**: [点击跳转 Zotero 库](zotero://select/items/0_EUXECEDX)
 
 
 > [!warning] Gemini 解析失败

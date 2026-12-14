@@ -5,15 +5,15 @@ if: Unknown
 published: "2026-12-01"
 doi: "10.1016/j.acra.2026.07.041"
 pmid: 42557206
-zotero_link: "zotero://select/items/0_U3QPG4P5"
+zotero_link: "zotero://select/items/0_AVP3CQQF"
 tags: #BC #HR+HER2- #GeminiAnalyzed
-sync_date: 2026-12-07
+sync_date: 2026-12-14
 ---
 # Radiomics Model Predicts Efficacy of First-Line CDK4/6 Inhibitor Combined with Endocrine Therapy in HR+/HER2- Advanced Breast Cancer.
 - **Journal**: Academic radiology (**IF: Unknown**)
 - **Published**: 2026-12-01 | **PMID**: 42557206
 - **DOI**: [10.1016/j.acra.2026.07.041](https://doi.org/10.1016/j.acra.2026.07.041)
-- **Zotero**: [点击跳转 Zotero 库](zotero://select/items/0_U3QPG4P5)
+- **Zotero**: [点击跳转 Zotero 库](zotero://select/items/0_AVP3CQQF)
 
 
 > [!warning] Gemini 解析失败

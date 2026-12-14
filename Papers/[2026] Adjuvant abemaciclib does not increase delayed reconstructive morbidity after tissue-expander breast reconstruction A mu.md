@@ -5,15 +5,15 @@ if: Unknown
 published: "2026-12-01"
 doi: "10.1016/j.ejso.2026.112201"
 pmid: 42858629
-zotero_link: "zotero://select/items/0_3ZP8M7TK"
+zotero_link: "zotero://select/items/0_RDA7UI6Z"
 tags: #BC #HR+HER2- #GeminiAnalyzed
-sync_date: 2026-12-07
+sync_date: 2026-12-14
 ---
 # Adjuvant abemaciclib does not increase delayed reconstructive morbidity after tissue-expander breast reconstruction: A multi-institutional propensity-matched analysis.
 - **Journal**: European journal of surgical oncology : the journal of the European Society of Surgical Oncology and the British Association of Surgical Oncology (**IF: Unknown**)
 - **Published**: 2026-12-01 | **PMID**: 42858629
 - **DOI**: [10.1016/j.ejso.2026.112201](https://doi.org/10.1016/j.ejso.2026.112201)
-- **Zotero**: [点击跳转 Zotero 库](zotero://select/items/0_3ZP8M7TK)
+- **Zotero**: [点击跳转 Zotero 库](zotero://select/items/0_RDA7UI6Z)
 
 
 > [!warning] Gemini 解析失败

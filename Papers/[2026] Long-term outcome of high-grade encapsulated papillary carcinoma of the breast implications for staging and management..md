@@ -5,15 +5,15 @@ if: Unknown
 published: "2026-12-01"
 doi: "10.1111/his.70240"
 pmid: 42544846
-zotero_link: "zotero://select/items/0_NN8KNKWP"
+zotero_link: "zotero://select/items/0_4AD5PBF8"
 tags: #BC #HR+HER2- #GeminiAnalyzed
-sync_date: 2026-12-07
+sync_date: 2026-12-14
 ---
 # Long-term outcome of high-grade encapsulated papillary carcinoma of the breast: implications for staging and management.
 - **Journal**: Histopathology (**IF: Unknown**)
 - **Published**: 2026-12-01 | **PMID**: 42544846
 - **DOI**: [10.1111/his.70240](https://doi.org/10.1111/his.70240)
-- **Zotero**: [点击跳转 Zotero 库](zotero://select/items/0_NN8KNKWP)
+- **Zotero**: [点击跳转 Zotero 库](zotero://select/items/0_4AD5PBF8)
 
 
 > [!warning] Gemini 解析失败

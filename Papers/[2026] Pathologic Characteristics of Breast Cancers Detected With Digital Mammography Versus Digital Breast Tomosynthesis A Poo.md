@@ -5,15 +5,15 @@ if: Unknown
 published: "2026-12-01"
 doi: "10.1016/j.acra.2026.07.048"
 pmid: 42595635
-zotero_link: "zotero://select/items/0_V4NWCVRI"
+zotero_link: "zotero://select/items/0_92BECT58"
 tags: #BC #HR+HER2- #GeminiAnalyzed
-sync_date: 2026-12-07
+sync_date: 2026-12-14
 ---
 # Pathologic Characteristics of Breast Cancers Detected With Digital Mammography Versus Digital Breast Tomosynthesis: A Pooled Comparative Analysis.
 - **Journal**: Academic radiology (**IF: Unknown**)
 - **Published**: 2026-12-01 | **PMID**: 42595635
 - **DOI**: [10.1016/j.acra.2026.07.048](https://doi.org/10.1016/j.acra.2026.07.048)
-- **Zotero**: [点击跳转 Zotero 库](zotero://select/items/0_V4NWCVRI)
+- **Zotero**: [点击跳转 Zotero 库](zotero://select/items/0_92BECT58)
 
 
 > [!warning] Gemini 解析失败

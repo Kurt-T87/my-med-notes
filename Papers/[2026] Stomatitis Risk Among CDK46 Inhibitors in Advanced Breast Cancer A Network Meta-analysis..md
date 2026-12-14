@@ -5,15 +5,15 @@ if: 12.5
 published: "2026-12-01"
 doi: "10.21873/anticanres.18476"
 pmid: 43132531
-zotero_link: "zotero://select/items/0_PIP7HBSW"
+zotero_link: "zotero://select/items/0_AB7RQBEF"
 tags: #BC #HR+HER2- #GeminiAnalyzed
-sync_date: 2026-12-07
+sync_date: 2026-12-14
 ---
 # Stomatitis Risk Among CDK4/6 Inhibitors in Advanced Breast Cancer: A Network Meta-analysis.
 - **Journal**: Anticancer research (**IF: 12.5**)
 - **Published**: 2026-12-01 | **PMID**: 43132531
 - **DOI**: [10.21873/anticanres.18476](https://doi.org/10.21873/anticanres.18476)
-- **Zotero**: [点击跳转 Zotero 库](zotero://select/items/0_PIP7HBSW)
+- **Zotero**: [点击跳转 Zotero 库](zotero://select/items/0_AB7RQBEF)
 
 
 > [!warning] Gemini 解析失败

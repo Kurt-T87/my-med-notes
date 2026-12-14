@@ -5,15 +5,15 @@ if: 7.9
 published: "2026-12-01"
 doi: "10.1016/j.breast.2026.104943"
 pmid: 42880095
-zotero_link: "zotero://select/items/0_4HFMDTMB"
+zotero_link: "zotero://select/items/0_QSQTZSK5"
 tags: #BC #HR+HER2- #GeminiAnalyzed
-sync_date: 2026-12-07
+sync_date: 2026-12-14
 ---
 # Clinical features associated with exceptional response on first-line anti-HER2-based therapy for metastatic breast cancer: real-world data from the ESME national cohort.
 - **Journal**: Breast (Edinburgh, Scotland) (**IF: 7.9**)
 - **Published**: 2026-12-01 | **PMID**: 42880095
 - **DOI**: [10.1016/j.breast.2026.104943](https://doi.org/10.1016/j.breast.2026.104943)
-- **Zotero**: [点击跳转 Zotero 库](zotero://select/items/0_4HFMDTMB)
+- **Zotero**: [点击跳转 Zotero 库](zotero://select/items/0_QSQTZSK5)
 
 
 > [!warning] Gemini 解析失败

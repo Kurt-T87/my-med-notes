@@ -5,15 +5,15 @@ if: 12.8
 published: "2026-12-05"
 doi: "10.1016/j.ejmech.2026.119229"
 pmid: 42612290
-zotero_link: "zotero://select/items/0_FQZZJ358"
+zotero_link: "zotero://select/items/0_URFWKT8T"
 tags: #BC #HR+HER2- #GeminiAnalyzed
-sync_date: 2026-12-07
+sync_date: 2026-12-14
 ---
 # Potential small-molecule tyrosine kinase inhibitors (TKIs) for the treatment of triple-negative breast cancer (TNBC): Targets, structure-activity relationships, and clinical studies.
 - **Journal**: European journal of medicinal chemistry (**IF: 12.8**)
 - **Published**: 2026-12-05 | **PMID**: 42612290
 - **DOI**: [10.1016/j.ejmech.2026.119229](https://doi.org/10.1016/j.ejmech.2026.119229)
-- **Zotero**: [点击跳转 Zotero 库](zotero://select/items/0_FQZZJ358)
+- **Zotero**: [点击跳转 Zotero 库](zotero://select/items/0_URFWKT8T)
 
 
 > [!warning] Gemini 解析失败

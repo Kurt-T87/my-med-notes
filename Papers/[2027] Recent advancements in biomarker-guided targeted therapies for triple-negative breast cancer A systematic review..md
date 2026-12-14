@@ -5,15 +5,15 @@ if: Unknown
 published: "2027-01-01"
 doi: "10.1016/j.prp.2026.156757"
 pmid: 43072051
-zotero_link: "zotero://select/items/0_TWR69BV8"
+zotero_link: "zotero://select/items/0_3FDXKUTE"
 tags: #BC #HR+HER2- #GeminiAnalyzed
-sync_date: 2026-12-07
+sync_date: 2026-12-14
 ---
 # Recent advancements in biomarker-guided targeted therapies for triple-negative breast cancer: A systematic review.
 - **Journal**: Pathology, research and practice (**IF: Unknown**)
 - **Published**: 2027-01-01 | **PMID**: 43072051
 - **DOI**: [10.1016/j.prp.2026.156757](https://doi.org/10.1016/j.prp.2026.156757)
-- **Zotero**: [点击跳转 Zotero 库](zotero://select/items/0_TWR69BV8)
+- **Zotero**: [点击跳转 Zotero 库](zotero://select/items/0_3FDXKUTE)
 
 
 > [!warning] Gemini 解析失败

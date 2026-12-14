@@ -5,15 +5,15 @@ if: 145.0
 published: "2026-11-28"
 doi: "10.1016/S0140-6736(26)02096-9"
 pmid: 42933459
-zotero_link: "zotero://select/items/0_BU6778KG"
+zotero_link: "zotero://select/items/0_8DEXPJEZ"
 tags: #BC #HR+HER2- #GeminiAnalyzed
-sync_date: 2026-12-07
+sync_date: 2026-12-14
 ---
 # Izalontamab brengitecan for HR+/HER2- breast cancer in China (PANKU-Breast01): a randomised, phase 3 trial.
 - **Journal**: Lancet (London, England) (**IF: 145.0**)
 - **Published**: 2026-11-28 | **PMID**: 42933459
 - **DOI**: [10.1016/S0140-6736(26)02096-9](https://doi.org/10.1016/S0140-6736(26)02096-9)
-- **Zotero**: [点击跳转 Zotero 库](zotero://select/items/0_BU6778KG)
+- **Zotero**: [点击跳转 Zotero 库](zotero://select/items/0_8DEXPJEZ)
 
 
 > [!warning] Gemini 解析失败

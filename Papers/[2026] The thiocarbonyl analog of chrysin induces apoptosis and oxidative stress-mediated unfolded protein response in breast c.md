@@ -5,15 +5,15 @@ if: 12.8
 published: "2026-11-15"
 doi: "10.1016/j.ejmech.2026.119201"
 pmid: 42579922
-zotero_link: "zotero://select/items/0_2QCJMFMI"
+zotero_link: "zotero://select/items/0_65MCHGDW"
 tags: #BC #HR+HER2- #GeminiAnalyzed
-sync_date: 2026-12-07
+sync_date: 2026-12-14
 ---
 # The thiocarbonyl analog of chrysin induces apoptosis and oxidative stress-mediated unfolded protein response in breast cancer cells.
 - **Journal**: European journal of medicinal chemistry (**IF: 12.8**)
 - **Published**: 2026-11-15 | **PMID**: 42579922
 - **DOI**: [10.1016/j.ejmech.2026.119201](https://doi.org/10.1016/j.ejmech.2026.119201)
-- **Zotero**: [点击跳转 Zotero 库](zotero://select/items/0_2QCJMFMI)
+- **Zotero**: [点击跳转 Zotero 库](zotero://select/items/0_65MCHGDW)
 
 
 > [!warning] Gemini 解析失败

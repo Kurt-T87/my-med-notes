@@ -5,15 +5,15 @@ if: Unknown
 published: "2026-12-01"
 doi: "10.1245/s10434-026-20545-z"
 pmid: 42758443
-zotero_link: "zotero://select/items/0_64TNUWUX"
+zotero_link: "zotero://select/items/0_NQKX4XB2"
 tags: #BC #HR+HER2- #GeminiAnalyzed
-sync_date: 2026-12-07
+sync_date: 2026-12-14
 ---
 # Real-World Clinical, Enviro-Logistical and Economic Implications of Sentinel Lymph Node Biopsy Omission in Early Breast Cancer.
 - **Journal**: Annals of surgical oncology (**IF: Unknown**)
 - **Published**: 2026-12-01 | **PMID**: 42758443
 - **DOI**: [10.1245/s10434-026-20545-z](https://doi.org/10.1245/s10434-026-20545-z)
-- **Zotero**: [点击跳转 Zotero 库](zotero://select/items/0_64TNUWUX)
+- **Zotero**: [点击跳转 Zotero 库](zotero://select/items/0_NQKX4XB2)
 
 
 > [!warning] Gemini 解析失败

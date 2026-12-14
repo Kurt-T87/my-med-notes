@@ -5,15 +5,15 @@ if: 7.9
 published: "2026-12-01"
 doi: "10.1016/j.clbc.2026.11.001"
 pmid: 43103127
-zotero_link: "zotero://select/items/0_GKUHRSMS"
+zotero_link: "zotero://select/items/0_KQICMHQP"
 tags: #BC #HR+HER2- #GeminiAnalyzed
-sync_date: 2026-12-07
+sync_date: 2026-12-14
 ---
 # Associations Between the 21-Gene Oncotype DX Recurrence Score, Ki67, and Race in Early Breast Cancer: An Analysis of the National Cancer Database.
 - **Journal**: Clinical breast cancer (**IF: 7.9**)
 - **Published**: 2026-12-01 | **PMID**: 43103127
 - **DOI**: [10.1016/j.clbc.2026.11.001](https://doi.org/10.1016/j.clbc.2026.11.001)
-- **Zotero**: [点击跳转 Zotero 库](zotero://select/items/0_GKUHRSMS)
+- **Zotero**: [点击跳转 Zotero 库](zotero://select/items/0_KQICMHQP)
 
 
 > [!warning] Gemini 解析失败

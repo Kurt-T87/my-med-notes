@@ -5,15 +5,15 @@ if: Unknown
 published: "2026-12-01"
 doi: "10.1016/j.suronc.2026.102569"
 pmid: 42767104
-zotero_link: "zotero://select/items/0_MN6IMIG5"
+zotero_link: "zotero://select/items/0_ICA4KHW3"
 tags: #BC #HR+HER2- #GeminiAnalyzed
-sync_date: 2026-12-07
+sync_date: 2026-12-14
 ---
 # Surgical treatment of breast cancer liver metastases - A study from the Danish Liver Cancer Group.
 - **Journal**: Surgical oncology (**IF: Unknown**)
 - **Published**: 2026-12-01 | **PMID**: 42767104
 - **DOI**: [10.1016/j.suronc.2026.102569](https://doi.org/10.1016/j.suronc.2026.102569)
-- **Zotero**: [点击跳转 Zotero 库](zotero://select/items/0_MN6IMIG5)
+- **Zotero**: [点击跳转 Zotero 库](zotero://select/items/0_ICA4KHW3)
 
 
 > [!warning] Gemini 解析失败

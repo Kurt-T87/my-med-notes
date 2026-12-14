@@ -5,15 +5,15 @@ if: Unknown
 published: "2026-12-01"
 doi: "10.1016/j.acra.2026.09.024"
 pmid: 42833970
-zotero_link: "zotero://select/items/0_QQSCECPA"
+zotero_link: "zotero://select/items/0_K3TQMD62"
 tags: #BC #HR+HER2- #GeminiAnalyzed
-sync_date: 2026-12-07
+sync_date: 2026-12-14
 ---
 # Vision Transformer for Pretreatment Prediction of Pathologic Complete Response in Multi-center Breast DCE-MRI.
 - **Journal**: Academic radiology (**IF: Unknown**)
 - **Published**: 2026-12-01 | **PMID**: 42833970
 - **DOI**: [10.1016/j.acra.2026.09.024](https://doi.org/10.1016/j.acra.2026.09.024)
-- **Zotero**: [点击跳转 Zotero 库](zotero://select/items/0_QQSCECPA)
+- **Zotero**: [点击跳转 Zotero 库](zotero://select/items/0_K3TQMD62)
 
 
 > [!warning] Gemini 解析失败

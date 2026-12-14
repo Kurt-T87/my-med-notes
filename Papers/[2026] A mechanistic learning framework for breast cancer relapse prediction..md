@@ -5,15 +5,15 @@ if: Unknown
 published: "2026-12-01"
 doi: "10.1016/j.mbs.2026.109830"
 pmid: 42892345
-zotero_link: "zotero://select/items/0_H2T433G7"
+zotero_link: "zotero://select/items/0_EWD4879H"
 tags: #BC #HR+HER2- #GeminiAnalyzed
-sync_date: 2026-12-07
+sync_date: 2026-12-14
 ---
 # A mechanistic learning framework for breast cancer relapse prediction.
 - **Journal**: Mathematical biosciences (**IF: Unknown**)
 - **Published**: 2026-12-01 | **PMID**: 42892345
 - **DOI**: [10.1016/j.mbs.2026.109830](https://doi.org/10.1016/j.mbs.2026.109830)
-- **Zotero**: [点击跳转 Zotero 库](zotero://select/items/0_H2T433G7)
+- **Zotero**: [点击跳转 Zotero 库](zotero://select/items/0_EWD4879H)
 
 
 > [!warning] Gemini 解析失败

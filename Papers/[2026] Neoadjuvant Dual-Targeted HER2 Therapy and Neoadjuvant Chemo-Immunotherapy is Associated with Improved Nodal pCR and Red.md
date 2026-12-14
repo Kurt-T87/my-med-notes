@@ -5,15 +5,15 @@ if: Unknown
 published: "2026-12-01"
 doi: "10.1245/s10434-026-20550-2"
 pmid: 42766268
-zotero_link: "zotero://select/items/0_X35CEF3R"
+zotero_link: "zotero://select/items/0_UR6CQD79"
 tags: #BC #HR+HER2- #GeminiAnalyzed
-sync_date: 2026-12-07
+sync_date: 2026-12-14
 ---
 # Neoadjuvant Dual-Targeted HER2 Therapy and Neoadjuvant Chemo-Immunotherapy is Associated with Improved Nodal pCR and Reduced Axillary Surgery.
 - **Journal**: Annals of surgical oncology (**IF: Unknown**)
 - **Published**: 2026-12-01 | **PMID**: 42766268
 - **DOI**: [10.1245/s10434-026-20550-2](https://doi.org/10.1245/s10434-026-20550-2)
-- **Zotero**: [点击跳转 Zotero 库](zotero://select/items/0_X35CEF3R)
+- **Zotero**: [点击跳转 Zotero 库](zotero://select/items/0_UR6CQD79)
 
 
 > [!warning] Gemini 解析失败

@@ -5,15 +5,15 @@ if: 7.9
 published: "2026-12-01"
 doi: "10.1016/j.breast.2026.104933"
 pmid: 42880094
-zotero_link: "zotero://select/items/0_8GD38KIU"
+zotero_link: "zotero://select/items/0_QIPI8NWA"
 tags: #BC #HR+HER2- #GeminiAnalyzed
-sync_date: 2026-12-07
+sync_date: 2026-12-14
 ---
 # Chemotherapy outcomes in human epidermal growth factor receptor 2-low, hormone receptor-positive metastatic breast cancer: Insights from the French multicenter ESME database.
 - **Journal**: Breast (Edinburgh, Scotland) (**IF: 7.9**)
 - **Published**: 2026-12-01 | **PMID**: 42880094
 - **DOI**: [10.1016/j.breast.2026.104933](https://doi.org/10.1016/j.breast.2026.104933)
-- **Zotero**: [点击跳转 Zotero 库](zotero://select/items/0_8GD38KIU)
+- **Zotero**: [点击跳转 Zotero 库](zotero://select/items/0_QIPI8NWA)
 
 
 > [!warning] Gemini 解析失败

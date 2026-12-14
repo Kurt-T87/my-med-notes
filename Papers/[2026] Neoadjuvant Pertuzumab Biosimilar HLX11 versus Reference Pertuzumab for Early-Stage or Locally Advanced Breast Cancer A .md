@@ -5,15 +5,15 @@ if: 12.5
 published: "2026-12-01"
 doi: "10.1158/1078-0432.CCR-26-1604"
 pmid: 42714872
-zotero_link: "zotero://select/items/0_JMDXZ3N5"
+zotero_link: "zotero://select/items/0_SRAAZ3DA"
 tags: #BC #HR+HER2- #GeminiAnalyzed
-sync_date: 2026-12-07
+sync_date: 2026-12-14
 ---
 # Neoadjuvant Pertuzumab Biosimilar HLX11 versus Reference Pertuzumab for Early-Stage or Locally Advanced Breast Cancer: A Phase III Equivalence Trial.
 - **Journal**: Clinical cancer research : an official journal of the American Association for Cancer Research (**IF: 12.5**)
 - **Published**: 2026-12-01 | **PMID**: 42714872
 - **DOI**: [10.1158/1078-0432.CCR-26-1604](https://doi.org/10.1158/1078-0432.CCR-26-1604)
-- **Zotero**: [点击跳转 Zotero 库](zotero://select/items/0_JMDXZ3N5)
+- **Zotero**: [点击跳转 Zotero 库](zotero://select/items/0_SRAAZ3DA)
 
 
 > [!warning] Gemini 解析失败

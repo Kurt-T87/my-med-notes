@@ -5,15 +5,15 @@ if: 25.2
 published: "2026-11-18"
 doi: "10.1186/s13045-026-01871-x"
 pmid: 43053184
-zotero_link: "zotero://select/items/0_D28EWNU8"
+zotero_link: "zotero://select/items/0_BQFZM57Q"
 tags: #BC #HR+HER2- #GeminiAnalyzed
-sync_date: 2026-12-07
+sync_date: 2026-12-14
 ---
 # Antibody-drug conjugates in HR-positive, HER2-negative metastatic breast cancer: evolving clinical roles and translational directions.
 - **Journal**: Journal of hematology & oncology (**IF: 25.2**)
 - **Published**: 2026-11-18 | **PMID**: 43053184
 - **DOI**: [10.1186/s13045-026-01871-x](https://doi.org/10.1186/s13045-026-01871-x)
-- **Zotero**: [点击跳转 Zotero 库](zotero://select/items/0_D28EWNU8)
+- **Zotero**: [点击跳转 Zotero 库](zotero://select/items/0_BQFZM57Q)
 
 
 > [!warning] Gemini 解析失败
